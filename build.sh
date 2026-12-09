@@ -3,6 +3,7 @@
 # Refuses to publish if a download fails or the list shrinks by more than half
 # (FORCE=1 overrides, e.g. after removing a source on purpose).
 set -euo pipefail
+export LC_ALL=C
 cd "$(dirname "$0")"
 tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 

@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths: [sources.txt, custom.txt, allow.txt, build.sh]
+concurrency: blocklist
 permissions:
   contents: write
 jobs:
