@@ -1,0 +1,2 @@
+# My own blocked domains, one per line. Edit on GitHub; the list rebuilds itself.
+# example.com blocks only that name; ||example.com^ also blocks all its subdomains.
