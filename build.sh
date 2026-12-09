@@ -15,10 +15,10 @@ clean sources.txt | while read -r url; do
 done > "$tmp/raw"
 
 # Keeps two line formats Pi-hole understands: "x" blocks exactly x,
-# "||x^" blocks x and all its subdomains. Hosts lines (0.0.0.0 x) become "x".
+# "||x^" blocks x and all its subdomains. Hosts lines ("<any IP> x") become "x".
 d='([a-z0-9_][a-z0-9_-]*\.)+[a-z0-9-]+'
 cat "$tmp/raw" custom.txt | tr -d '\r' | tr '[:upper:]' '[:lower:]' \
-  | sed -E 's/#.*//; s/^(0\.0\.0\.0|127\.0\.0\.1|::1?)[[:space:]]+//; s/\^.*$/^/; s/[[:space:]]+$//' \
+  | sed -E 's/#.*//; s/^([0-9.]+|::1?)[[:space:]]+//; s/\^.*$/^/; s/[[:space:]]+$//' \
   | grep -E "^($d|\|\|$d\^)$" \
   | grep -vE '^[0-9.]+$|^(localhost|local|broadcasthost)(\.localdomain)?$' \
   | sort -u > "$tmp/all"
