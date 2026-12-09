@@ -20465,6 +20465,7 @@ a-api.skz.dev
 a-b-c-d.xyz
 a-blog.eu
 a-dns-google.com
+a-graph.facebook.com
 a-ofeta54354.cfd
 a-paxful.com
 a-r.m-4.sakura
@@ -26072,6 +26073,7 @@ ads.affiliates-spinit.com
 ads.affiliates.match.com
 ads.afraccess.com
 ads.ahds.ac.uk
+ads.aimitv.com
 ads.ak.facebook.com.edgesuite.net
 ads.allsites.com
 ads.almasdarnews.com
@@ -29582,6 +29584,8 @@ aibuy-api.aibuy.io
 aibuzzcentral.com
 aibvlvplqwkq.com
 aic-common.lgthinq.com
+aic-ngfts.lge.com
+aic.cdpsvc.lgtvcommon.com
 aic.kigyo-support.com
 aicc108-demo.pages.dev
 aichaintrader.app
@@ -46773,7 +46777,6 @@ analytics.fashioninspiration.ro
 analytics.favcy.com
 analytics.fdtraders.net
 analytics.femalefirst.co.uk
-analytics.ff.avast.sec.miui.com
 analytics.fieldbee.com
 analytics.fiquipedia.es
 analytics.firstbankcard.com
@@ -47728,6 +47731,7 @@ androidlost.firebaseio.com
 androidmetricsasia.com
 androidplayhack.com
 androidsdkstream.com
+androidtvlauncherxfe-pa.googleapis.com
 androidwebkit.com
 androidweblog.com
 androidwifihack.net
@@ -49213,6 +49217,7 @@ api.eternavitrine.com
 api.ethzone.io
 api.eudicasdopadrinho.com
 api.euluizsalles.com.br
+api.euro.hismarttv.com
 api.eurovation.tw
 api.eusoumarcospaulo.com.br
 api.evamansour.com.br
@@ -50678,6 +50683,7 @@ app.hapicolibri.fr
 app.happening.co.in
 app.happyar.world
 app.hauskey.com
+app.hbbtv.hse24.com
 app.headuplabs.com
 app.health.bjc.org
 app.healthteams.com.au
@@ -52196,6 +52202,7 @@ appsmoonbeam.network
 appsnmp-trace.agent.datadoghq.com
 appsokxwalllt.wixstudio.com
 appspeed.monster
+appspot-preview.l.google.com
 appspy-net.firebaseio.com
 appspy.net
 appsrc.primevortextechbox.lat
@@ -56895,6 +56902,7 @@ b00king.page48372.shop
 b0104c96dd.cf5153f67e.com
 b014381c95cb.com
 b01c512075.7ea4360b7c.com
+b02.black.ndmdhs.com
 b031f8fbcf.7071813400.com
 b04-204.lat
 b0a28e2c7f.198584fc95.com
@@ -57395,6 +57403,7 @@ backdoor.hi88.credit
 backdoor.hi88.wanjohn.site
 backdoor.hi880a.com
 backdoor.hi888casino.xyz
+backdoor.hi88casino.top
 backdoor.hi88is.com
 backdoor.hi88nhacai.org
 backdoor.hi88online.club
@@ -59149,6 +59158,7 @@ bdckqpofmclr.com
 bdcm.kandianla.com
 bdcmwcl.icu
 bdcode.qinglm.com
+bdcore-apr-lb.bda.ndmdhs.com
 bddaxoaaco.bid
 bddb2d2561.62b81f5af3.com
 bddbdb.sbs
@@ -65548,6 +65558,7 @@ bravenduq.net
 bravespace.pro
 bravestking.borsodchern.us
 bravetense.com
+bravia.dl.playstation.net
 bravica.xyz
 bravmorquenthis-zeldravolix-plenxarqel-nexvath.pages.dev
 bravo-flowdex-engine.com
@@ -68219,6 +68230,7 @@ c2.hi88.credit
 c2.hi88.wanjohn.site
 c2.hi880a.com
 c2.hi888casino.xyz
+c2.hi88casino.top
 c2.hi88is.com
 c2.hi88nhacai.org
 c2.hi88online.club
@@ -71891,6 +71903,7 @@ cdn.residencemilano.org
 cdn.rozetka.com.ua
 cdn.sailfish.media
 cdn.saltstone.shop
+cdn.samsungcloudsolution.net
 cdn.sanantonio-lasik.com
 cdn.secretnamibia.com
 cdn.seniorcarecounsel.com
@@ -78936,6 +78949,7 @@ cloud.americanhartfordg.com
 cloud.andpizza-email.com
 cloud.apderm-email.com
 cloud.arcantcg.com.br
+cloud.arqiva.tv
 cloud.awhr-email.com
 cloud.ayush-herbs.com
 cloud.azafinance.com
@@ -89128,6 +89142,7 @@ d1e0ih91r2lgbn.cloudfront.net
 d1e1rbybdt265x.cloudfront.net
 d1g1talpoint.xyz
 d1hmxkpwby0d4s.org
+d1jwpcr0q4pcq0.cloudfront.net
 d1malk.phoniche1lo.in.net
 d1oxlq5h9kq8q5.cloudfront.net
 d1pool.ddns.net
@@ -92918,6 +92933,7 @@ data.aquilis.tech
 data.areavip.realmadrid.es
 data.armadiorack24.it
 data.armariorack24.es
+data.arqiva.tv
 data.ars-salutaris.se
 data.artangels.net
 data.articles.ringcentral.com
@@ -98486,6 +98502,7 @@ device.webspecmail.com
 deviceauth.dmv.ca.gov
 devicecharitable.com
 devicecontent.icuracao.com
+devicemessaging.us-east-1.amazon.com
 devicenotificationes.com
 devicepref.litknit.com
 devices.yondercard.com
@@ -105537,6 +105554,7 @@ e2.capitalandgrowth.org
 e2.cub.com.au
 e2.e.worklife.fr
 e2.extreme-dm.com.prx.proxywebsite.co.uk
+e2.resources.foxtel.com.au
 e2.thedailybeast.com
 e2.wetterkameras.com
 e218cdc27d.com
@@ -148331,6 +148349,7 @@ federalacerbitylid.com
 federalcertainty.com
 federalgovernment.tech
 federalhappyjdi.site
+federatedml-pa.googleapis.com
 federicksofhollywood.com
 fedex-rescheduel-date.com
 fedex-rescheduel-delivery-date.com
@@ -159088,6 +159107,7 @@ gamespool.online
 gamespothacks.com
 gamespress.net
 gamesprohacks.com
+gamespromotion.samsungcloudsolution.com
 gamesqeek.info
 gamessteam.com
 gamessupersite.com
@@ -180940,9 +180960,20 @@ hba.hebammen.at
 hbaazk.bukalapak.com
 hbahrd.yogibo.jp
 hbblerec.berriesandco.pl
+hbbtv-1.eurosport.com
 hbbtv-track.prosieben.de
 hbbtv-track.prosiebensat1puls4.com
+hbbtv-track.redbutton.de
+hbbtv.3sat.de
+hbbtv.kabeleins.de
 hbbtv.mediaset.net
+hbbtv.qvc.de
+hbbtv.rtl2.de
+hbbtv.sat1.de
+hbbtv.sixx.de
+hbbtv.superrtl.de
+hbbtv01p.anixe.net
+hbbtvapp.sonnenklar.tv
 hbbxkbjhiiue.bid
 hbbynt.xyz
 hbchwmrqb.bid
@@ -181485,6 +181516,7 @@ heldciviliandeface.com
 helder-flowdexsystem.com
 helderbitnova-app.com
 helderrendemvale.digital
+helderspaargenuur.digital
 heldervalnex.store
 heldervaltrixsolution.com
 helen003.freeddns.org
@@ -182424,6 +182456,7 @@ hi8878.net
 hi888casino.xyz
 hi888com.com
 hi88az.com
+hi88casino.top
 hi88he.com
 hi88is.com
 hi88nhacai.org
@@ -189410,6 +189443,7 @@ indignationmapprohibited.com
 indignationstripesseal.com
 indigocrest.top
 indigoebony.shop
+indigoquaycorner.shop
 indigsvemb.store
 indique.bemmaisseguro.com
 indique.phooto.com.br
@@ -211744,6 +211778,7 @@ littedivin.cyou
 litterbolo.com
 littertradition.com
 littlebarnapothecary.mom
+littlecabinetfurniture.shop
 littlecutecats.com
 littleduck.fr
 littleearthquakeprivacy.com
@@ -211841,6 +211876,7 @@ live.centtrip.com
 live.comunicaciones.jetstereo.com
 live.cultivateadvisors.com
 live.denmanprospect.com.au
+live.direct.ly
 live.ff.co
 live.gebenna.com
 live.glindemann.digital
@@ -218707,6 +218743,7 @@ logowanie.lpkobp.online
 logping.exblog.jp
 logql.yahoo.co.jp
 logresempales.shop
+logrocket.com
 logromandatoro.com
 logru.vietnamplus.vn
 logs-api.shoprunner.com
@@ -218718,6 +218755,7 @@ logs.datadoghq.eu
 logs.ennexa.com
 logs.gaaana.com
 logs.insight.rapid7.com
+logs.locarta.co
 logs.sexy-parade.com
 logs.singular.net
 logs.theccaa.com
@@ -227225,6 +227263,7 @@ marzavi-kxt-belorun-c5x1dw78.pages.dev
 marzenaszafirowicz.cyou
 marzijay.top
 marzorevenger.duckdns.org
+mas-sdk.amazon.com
 mas.hronboard.me
 masaedediifdweoriwosiad.site
 masajuiksioosposo.site
@@ -243112,6 +243151,7 @@ nbalivemobilehack.net
 nbanba.lt
 nbator.ru
 nbbvpxfxnamb.com
+nbc-jite.nbcuni.com
 nbclkgok.bid
 nbcnews.black.news
 nbcpb.danielfootwear.com
@@ -246555,7 +246595,6 @@ nmesbjkqkkoy.bid
 nmetrics.coles.com.au
 nmetrics.creditcards.money.qantas.com
 nmetrics.koganmoney.com.au
-nmetrics.samsungmobile.com
 nmetrics.virginmoney.com.au
 nmevhudzi.com
 nmf.thegoodbroker.co.nz
@@ -246709,6 +246748,7 @@ nobiboard.site
 nobilefondenza.com
 nobilefondenza.store
 nobilerendivo.digital
+nobiloption-ai.online
 nobiloption-ai.sbs
 nobiojam.site
 nobitermu.site
@@ -247428,6 +247468,7 @@ notice.jmsecs.com
 notice.order-eu5960.com
 notice.order-eu7672.com
 notice.reception-eu4428.com
+notice.samsungcloudsolution.com
 notice.umaiban.com
 notice.xupzp.com
 notice.zyjgjzkj.com
@@ -247472,6 +247513,7 @@ notifications5-noneu.truecaller.com
 notifscand.online
 notify-service.biz
 notify.bugsnag.appstore.a2z.com
+notify.firetv.bugsnag.appstore.a2z.com
 notify.pray.com
 notifycertainty.com
 notifyday.com
@@ -249386,7 +249428,6 @@ o.slacker.com
 o.smartfax.com
 o.sst.orangecitypoker.com
 o.swisscom.ch
-o.xbox.com
 o.xofilmes.com
 o.xoporn.com
 o0.b0b1o.bid
@@ -258276,7 +258317,6 @@ orsodaououaebufbeob.ru
 orsodaououaebufbeobx.biz
 orsolyabako.com
 orssengseen.com
-ort-stsdk.vivoglobal.com
 ortange.fr
 ortattumol.cyou
 ortbuddy.dev
@@ -258367,6 +258407,8 @@ osamd.online
 osaminemero.cfd
 osanmeijvqh.com
 osanyc.xyz
+osb-apps-v2.samsungqbe.com
+osb-eusvc.samsungqbe.com
 osb-ussvc.samsungqbe.com
 osbblnlmwzcr.com
 osbornetowers.com
@@ -259088,6 +259130,7 @@ overggreyh.cyou
 overheadnell.com
 overheadplough.com
 overhearpeasantenough.com
+overheat.de
 overheatusa.com
 overhrigua.cyou
 overjoyeddarkenedrecord.com
@@ -259561,6 +259604,7 @@ p-02-ngoeurem.s3.us-east-2.amazonaws.com
 p-93-z.ru
 p-99o.ru
 p-code.io
+p-hbbtv.superrtl.de
 p-k.kuka.com
 p-l005616560.scuoladipsicoterapiaerichfromm.it
 p-oferta718381923812312.cfd
@@ -264091,6 +264135,7 @@ pavle.exclusive-offers-su.click
 pavo8rex.lat
 pavotvapk.in
 pavren.shop
+pavv.co.kr
 pawbothcompany.com
 pawderstream.com
 pawditechapel.shop
@@ -269914,7 +269959,6 @@ pmgfwya.icu
 pmgmbpuiblak.com
 pmiiylss.bid
 pmiots.thalasso-saintmalo.com
-pmir.sec.miui.com
 pmiskc.cn
 pmjauuqinuqnp.space
 pmkdisodic.cfd
@@ -269982,6 +270026,7 @@ pnaagn.haekplanter-heijnen.dk
 pnabr.vinylstatus.com
 pnads.com
 pnael-checking.live
+pnaf.site
 pnalumni.dgitd.anchorbolnorth.com
 pnaqheqnsa.in
 pncqz.quince.com
@@ -271400,6 +271445,7 @@ postanotariatosso.oa.r.appspot.com
 postarubai.com
 postatasse.cyou
 postback.iwoop.com
+postback.pointwise.co
 postback1win.com
 postbackstat.biz
 postbox.mos.ru
@@ -273905,6 +273951,7 @@ prouceteir.com
 proudlysurly.com
 proudmorale.com
 proudosmen.com
+prov.samsungcloudsolution.com
 provalenanalytics.com
 provalist.info
 provaultis.com
@@ -278661,7 +278708,6 @@ r.presspadnews.com
 r.reklama.biz
 r.rover.com
 r.servermanagemen.xyz
-r.sg.sec.miui.com
 r.sportsie.com
 r.studiosarte.com
 r.tinmoi24.vn
@@ -296370,6 +296416,8 @@ redbullpolska.com
 redbullrecruit.com
 redbullrecruitee.com
 redbulltalents.com
+redbutton-adproxy-lb-prod.redbutton.de
+redbutton-lb-prod.redbutton.de
 redcartpress.shop
 redcel.io
 redcloud73.sbs
@@ -305686,9 +305734,13 @@ samstack.io
 samsunbilgisayartamiri.com
 samsung-klimatyzacja.pl
 samsung.apps.linkpc.net
+samsungcloudsolution.com
+samsungcloudsolution.net
+samsungelectronics.com
 samsungeurope.eu.qualtrics.com
 samsunggiveaways.com
 samsunggratech.com
+samsungqbe.com
 samsungvn.info
 samt.frankly.ch
 samt.swisscanto.com
@@ -306196,6 +306248,7 @@ sarver.ononnobd.com
 sarver.shobjibazar.com
 saryprocedentw.info
 sas.adamasjeans.com
+sas.samsungcloudsolution.com
 sas.shosharabia.com
 sas2.arrowforge.de
 sasc.solidworks.com
@@ -308004,6 +308057,7 @@ sdk.asapp.com
 sdk.dofunapps.com
 sdk.eqmob.com
 sdk.follow-apps.com
+sdk.hockeyapp.net
 sdk.iappgame.com
 sdk.kokocads.com
 sdk.qikify.com
@@ -309522,7 +309576,6 @@ sentry.footballiapp.com
 sentry.malltina.com
 sentry.quera.org
 sentry.rottne.com
-sentry.sec.miui.com
 sentry.virgool.io
 sentshared.com
 senurinoloru.com
@@ -324474,7 +324527,6 @@ smetrics.saltverde.com
 smetrics.samedelman.ca
 smetrics.sammenomkraeft.dk
 smetrics.samsca.com
-smetrics.samsung.com.cn
 smetrics.samsunglife.com
 smetrics.sandbox.ford.com
 smetrics.santandertravelinsurance.co.uk
@@ -342393,6 +342445,7 @@ standalone-update.blitzpeak.shop
 standard-id9932.top
 standardcrown.lol
 standardpoetry.com
+standardpress.shop
 standardresourcebank.com
 standardscyan.cfd
 standardsformentoring.org
@@ -345699,6 +345752,7 @@ start.aomg5bzv7.com
 start.ashfieldmeetings.com
 start.cheerfulhealthyme.com
 start.datingsitesinfo.com
+start.digitaltext.rtl.de
 start.ecornell.com
 start.ewicenter.pl
 start.hearsaysocial.com
@@ -346753,6 +346807,7 @@ stats.galeriastron.com
 stats.galleriacortona.com
 stats.gamefly.com
 stats.gamestop.com
+stats.gc.apple.com
 stats.geekish.dev
 stats.geobox.app
 stats.gesund-vital-lebensfreude.com
@@ -368271,6 +368326,7 @@ truly1-nobis22.cfd
 truly1-odio81.cfd
 truly1-pariatur47.cfd
 truly1-perferendis52.cfd
+truly1-perspiciatis75.cfd
 truly1-quae1.cfd
 truly1-quae14.cfd
 truly1-quam7.cfd
@@ -368423,6 +368479,7 @@ truly6-magni2.cfd
 truly6-modi87.cfd
 truly6-molestiae15.cfd
 truly6-necessitatibus73.cfd
+truly6-neque36.cfd
 truly6-nisi76.cfd
 truly6-odio48.cfd
 truly6-qui98.cfd
@@ -373469,6 +373526,7 @@ us-agent-intakepl-metrics.agent.datadoghq.com
 us-aldi.bracerosette.shop
 us-aldi.modillionbracket.shop
 us-aldistore.zephyrcolre.com
+us-api.samsungyosemite.com
 us-appsuites.wixstudio.com
 us-atomicwallet.com
 us-banklivewindow.com
@@ -373594,6 +373652,7 @@ us.arjo.com
 us.auto-financed.com
 us.bitcoin.cz
 us.btmods.net
+us.cdpsvc.lgtvcommon.com
 us.cf
 us.cfcnet.to
 us.coinum.org
@@ -373604,6 +373663,8 @@ us.event.cmp.advertising.com
 us.fujimed.com
 us.fujirebio.com
 us.getinge.com
+us.homeprv.lgtvcommon.com
+us.ibs.lgappstv.com
 us.joy4us-1.shop
 us.ledger-lives-connects.com
 us.lubricants.mobil.com
@@ -373612,12 +373673,14 @@ us.madmining.club
 us.micardapi.micloud.xiaomi.net.iberostar.com
 us.multipool.us
 us.noteapi.micloud.xiaomi.net.iberostar.com
+us.nudge.lgtvcommon.com
 us.ozco.in
 us.pdc.micloud.xiaomi.net.iberostar.com
 us.qualifyforcare.org
 us.rewardearners.com
 us.rmcontent.advertising.com
 us.rmevent.advertising.com
+us.service.lgtvcommon.com
 us.ssh.csr21.net.easyjet.com
 us.unidingcom.com
 us.vastilymoid.com
@@ -383935,6 +383998,7 @@ vynloop.blog
 vynnex.blog
 vynosense.site
 vynosgainexsolution.com
+vynosifytech.pro
 vynpulse.sbs
 vyocqq.com
 vyokstnvulxsu.space
@@ -398369,6 +398433,7 @@ www.hi88.credit
 www.hi88.wanjohn.site
 www.hi880a.com
 www.hi888casino.xyz
+www.hi88casino.top
 www.hi88is.com
 www.hi88nhacai.org
 www.hi88online.club
@@ -417328,7 +417393,6 @@ zmdtxdomsoo.bid
 zme1roui.expans-homeland.in.net
 zmeilrgkwdsgv.website
 zmetrics.boston.com
-zmetrics.msn.com
 zmexq.cn
 zmfcnlvu.xyz
 zmfdxt.megastudy.net
@@ -485367,6 +485431,10 @@ zzzzzzz0379098305467195353458278.com
 ||adenabler.com^
 ||adenc.co.kr^
 ||adeneirl.com^
+||adeng-identity-prod3.bdp.roku.com^
+||adeng-looker-bi-oneview-prod-1001.bdp.roku.com^
+||adeng-looker-dev-1001.bdp.roku.com^
+||adeng-looker-dev-1003.bdp.roku.com^
 ||adengage.com^
 ||adengine.makemytrip.com^
 ||adengine.telewebion.ir^
@@ -485809,6 +485877,7 @@ zzzzzzz0379098305467195353458278.com
 ||adhunter.de^
 ||adhunter.media^
 ||adhyhsjjjrk.biz^
+||adi-airflow.bdp.roku.com^
 ||adi-foundation.com^
 ||adi-predict-street.org^
 ||adi-predictions.com^
@@ -520941,6 +521010,7 @@ zzzzzzz0379098305467195353458278.com
 ||analytics.feuerwehr-wetzlar.de^
 ||analytics.ff.avast.com.intern.schreinereistumpf.de^
 ||analytics.ff.avast.com^
+||analytics.ff.avast.sec.miui.com^
 ||analytics.ff.awast.com^
 ||analytics.ff.works^
 ||analytics.ffbad.org^
@@ -531918,6 +531988,7 @@ zzzzzzz0379098305467195353458278.com
 ||api-analytics-ijywe5kgva-uc.a.run.app^
 ||api-analytics-in.huami.com^
 ||api-analytics-prod-527827123881.us-east1.run.app^
+||api-analytics-qa.samsungknox.com^
 ||api-analytics-sg.huami.com^
 ||api-analytics-szxpy.ondigitalocean.app^
 ||api-analytics-us.huami.com^
@@ -532356,6 +532427,7 @@ zzzzzzz0379098305467195353458278.com
 ||api.999999.pro^
 ||api.abcdn.icu^
 ||api.accelerator.intl.miui.com^
+||api.account.preview.n.xiaomi.net^
 ||api.acoens.com^
 ||api.ad.launcher.campmobile.com^
 ||api.ad.logic-test.viasat.io^
@@ -533925,6 +533997,7 @@ zzzzzzz0379098305467195353458278.com
 ||apkremipoker.com^
 ||apkrep.avcdn.net^
 ||apkrep.ff.avast.com^
+||apkrep.ff.avast.sec.miui.com^
 ||apkrestu.com^
 ||apkrkeis.biz^
 ||apks.software^
@@ -551222,6 +551295,7 @@ zzzzzzz0379098305467195353458278.com
 ||au-zoome-casino.click^
 ||au-zoome.com^
 ||au.ff.avast.com^
+||au.ff.avast.sec.miui.com^
 ||au.gp^
 ||au.greylabeldelivery.com^
 ||au.interface.com^
@@ -553319,6 +553393,7 @@ zzzzzzz0379098305467195353458278.com
 ||auth.dev.adoptsequence.com^
 ||auth.dev.americastonevenice.com^
 ||auth.ethereum.vc^
+||auth.ff.avast.sec.miui.com^
 ||auth.gy^
 ||auth.ispydecor.com^
 ||auth.l17.cn^
@@ -613120,6 +613195,7 @@ zzzzzzz0379098305467195353458278.com
 ||bugpuk.ru^
 ||bugreflectmarketing.com^
 ||bugreport.pages.dev^
+||bugreport.pt.xiaomi.com^
 ||bugreport.tt286.com^
 ||bugreport.xiaomi.net^
 ||bugs-bunny.sb.avast.com^
@@ -671663,6 +671739,7 @@ zzzzzzz0379098305467195353458278.com
 ||console.actions.google.analiseja.site^
 ||console.ad.logic-test.viasat.io^
 ||console.ad.logic.viasat.io^
+||console.admin.xmpush.xiaomi.com^
 ||console.ads.fanta-olimpiadi.com^
 ||console.ads.quellidifantasanremo.com^
 ||console.aeidi.com^
@@ -710137,6 +710214,7 @@ zzzzzzz0379098305467195353458278.com
 ||dev.snuffphonesex.com^
 ||dev.soft-png-cdn.com^
 ||dev.splatco.com^
+||dev.staging.api.developer.n.xiaomi.com^
 ||dev.symbiotic.com.tw^
 ||dev.syncengine.io^
 ||dev.tbllprem.com^
@@ -731659,7 +731737,6 @@ zzzzzzz0379098305467195353458278.com
 ||driveinvention.shop^
 ||driveky.com^
 ||drivela.shop^
-||driveldeino.com^
 ||driveledger.xyz^
 ||driveless.pt^
 ||driveloc.com.br^
@@ -735234,7 +735311,6 @@ zzzzzzz0379098305467195353458278.com
 ||duetocovid.com^
 ||duetocovid19.com^
 ||duetschebank.com^
-||duetsyapping.cyou^
 ||duettofur.shop^
 ||duettolutistssquama.qpon^
 ||duetuned.shop^
@@ -772950,11 +773026,18 @@ zzzzzzz0379098305467195353458278.com
 ||extranet-partner-reports.com^
 ||extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com^
 ||extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com^
+||extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com^
 ||extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com^
+||extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com^
 ||extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com^
+||extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com^
+||extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com^
+||extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com^
 ||extranet.eigendlayer.xyz^
+||extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com^
+||extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com^
 ||extranet.tomiokasuisan.com^
 ||extranetkghm.com^
 ||extranetpartner-reports.com^
@@ -858665,6 +858748,17 @@ zzzzzzz0379098305467195353458278.com
 ||h4factor.com^
 ||h4g3z1-fake.web.app^
 ||h4g3z1-hoster.web.app^
+||h4g3z1-native-amazon.web.app^
+||h4g3z1-native-apple.web.app^
+||h4g3z1-native-huawei.web.app^
+||h4g3z1-native-lgwebos.web.app^
+||h4g3z1-native-oppo-realme.web.app^
+||h4g3z1-native-roku.web.app^
+||h4g3z1-native-samsung.web.app^
+||h4g3z1-native-tiktok.web.app^
+||h4g3z1-native-vivo.web.app^
+||h4g3z1-native-winoffice.web.app^
+||h4g3z1-native-xiaomi.web.app^
 ||h4g3z1-popupads.web.app^
 ||h4g3z1-tif.web.app^
 ||h4g3z1-ultimate.web.app^
@@ -858816,7 +858910,6 @@ zzzzzzz0379098305467195353458278.com
 ||h5m0.cn^
 ||h5mo1i5m.4949390.com^
 ||h5mone.com^
-||h5mq78cmrklcrw8otwzhcj8l9if5tw154nxc.cfd^
 ||h5mx.openmall.vip^
 ||h5nd.team^
 ||h5o61akbx.com^
@@ -859875,7 +859968,6 @@ zzzzzzz0379098305467195353458278.com
 ||haidasports.com^
 ||haidivssugelanlishizhanji.cn^
 ||haidong.buzz^
-||haiduckrustics.rest^
 ||haidukdallansert.cyou^
 ||haidw.de^
 ||haiehausschuhen.de^
@@ -860470,7 +860562,6 @@ zzzzzzz0379098305467195353458278.com
 ||hallaremarkets.com^
 ||hallarr.digital^
 ||hallbenefits.com^
-||hallboysarcastcamaile.cfd^
 ||hallcase.com^
 ||halldata.com^
 ||halldayforecast.com^
@@ -867598,7 +867689,6 @@ zzzzzzz0379098305467195353458278.com
 ||helderrendemvale-nl.com^
 ||helderrendemvale.live^
 ||helderrendemvale.net^
-||helderspaargenuur.digital^
 ||helderspaargenuur.net^
 ||helderspaargenuur.pro^
 ||helderspaarkolnis.net^
@@ -904311,7 +904401,6 @@ zzzzzzz0379098305467195353458278.com
 ||indigoocard.com^
 ||indigoperfumeryshop.shop^
 ||indigoquayaisle.shop^
-||indigoquaycorner.shop^
 ||indigoquaydepot.shop^
 ||indigoquistcioor.pro^
 ||indigotop7.xyz^
@@ -911142,6 +911231,7 @@ zzzzzzz0379098305467195353458278.com
 ||intrameds.com^
 ||intranaut.space^
 ||intranet-volvocars.com^
+||intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com^
 ||intranet.dcorp.com.vn^
 ||intranet.essaywriterdodo.com^
 ||intranet.grupojarbet.com^
@@ -912968,6 +913058,7 @@ zzzzzzz0379098305467195353458278.com
 ||ip-geo.appspot.com^
 ||ip-geo.iqiyi.com^
 ||ip-info.ff.avast.com^
+||ip-info.ff.avast.sec.miui.com^
 ||ip-label.net^
 ||ip-live.com^
 ||ip-ptr.tech^
@@ -965106,6 +965197,7 @@ zzzzzzz0379098305467195353458278.com
 ||kz-romsp-unifyconfig.vivoglobal.com^
 ||kz-st-exappupgrade.vivoglobal.com^
 ||kz-st-sl.vivoglobal.com^
+||kz-st-sysupgrade.vivoglobal.com^
 ||kz-stsdk.vivoglobal.com^
 ||kz-timesync.vivoglobal.com^
 ||kz-vcode-api.vivoglobal.com^
@@ -984266,7 +984358,6 @@ zzzzzzz0379098305467195353458278.com
 ||littleburgundy.evergage.com^
 ||littlebyte.net^
 ||littlecabinegtco.shop^
-||littlecabinetfurniture.shop^
 ||littlecaesars.bar^
 ||littlecaesars.rest^
 ||littlecaesars.shop^
@@ -991233,6 +991324,7 @@ zzzzzzz0379098305467195353458278.com
 ||log.printboxteam.com^
 ||log.privtech.co.jp^
 ||log.prod.golf-rival.com^
+||log.pt.xiaomi.com^
 ||log.publicdataroute.cc^
 ||log.puntomagicomx.com^
 ||log.pvp-bar.com^
@@ -991674,7 +991766,9 @@ zzzzzzz0379098305467195353458278.com
 ||log3-misc.amemv.com.queniurc.com^
 ||log3-misc.amemv.com.w.cdngslb.com^
 ||log3-misc.amemv.com^
+||log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com^
 ||log3-normal-c-alisg.tiktokv.com^
+||log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com^
 ||log3-normal-c-useast1a.tiktokv.com^
 ||log3-normal-hl.toutiaoapi.com^
 ||log3-normal-lf.toutiaoapi.com^
@@ -993124,6 +993218,7 @@ zzzzzzz0379098305467195353458278.com
 ||logs.dailyobjects.com^
 ||logs.dashlane.com^
 ||logs.datadoghq.com^
+||logs.dev.sr.roku.com^
 ||logs.devid.net^
 ||logs.docnhanh.com.vn^
 ||logs.dohaxe.com^
@@ -993205,6 +993300,7 @@ zzzzzzz0379098305467195353458278.com
 ||logs.mw-pf.jp^
 ||logs.my.idfcfirst.bank.in^
 ||logs.mypaymentvault.com^
+||logs.n.xiaomi.com^
 ||logs.nandu.com^
 ||logs.naukri.com^
 ||logs.naukrigulf.com^
@@ -993267,6 +993363,7 @@ zzzzzzz0379098305467195353458278.com
 ||logs.spilgames.com^
 ||logs.squib365.com^
 ||logs.squid.wtf^
+||logs.sr.roku.com^
 ||logs.sso235.com^
 ||logs.starbolt.io^
 ||logs.stormforge.gg^
@@ -1026578,6 +1026675,7 @@ zzzzzzz0379098305467195353458278.com
 ||mcs-sg.tiktok.com^
 ||mcs-sg.tiktokv.com.edgekey.net^
 ||mcs-sg.tiktokv.com^
+||mcs-tiktok.byteoversea.net^
 ||mcs-ttp.lemon8-app.us^
 ||mcs-ttp2.lemon8-app.us^
 ||mcs-ttp2.tiktokv.us.edgesuite.net^
@@ -1035147,6 +1035245,7 @@ zzzzzzz0379098305467195353458278.com
 ||metric-vote.sbs^
 ||metric.0.realmebbs.com.obs.myhuaweicloud.com^
 ||metric.6p71hs.top^
+||metric.account-samsung.com^
 ||metric.acestudio.ai^
 ||metric.agrarzone.de^
 ||metric.agrarzone.se^
@@ -1039965,6 +1040064,7 @@ zzzzzzz0379098305467195353458278.com
 ||mickstatham.com^
 ||micled.cn^
 ||miclominestar.org^
+||micloudevents.preview.n.xiaomi.com^
 ||micluhoho.shop^
 ||micmeupcentral.shop^
 ||micmitosas.top^
@@ -1052429,6 +1052529,7 @@ zzzzzzz0379098305467195353458278.com
 ||mon.lc^
 ||mon.m6web.fr^
 ||mon.musical.ly^
+||mon.n.xiaomi.com^
 ||mon.net.br^
 ||mon.snssdk.com^
 ||mon.tiktokv.com^
@@ -1053452,6 +1053553,7 @@ zzzzzzz0379098305467195353458278.com
 ||monitor-sort.com^
 ||monitor-stg.fci.fmon.fptcloud.com^
 ||monitor-stsdk.vivo.com.cn^
+||monitor-stsdk.vivoglobal.com^
 ||monitor-trustwallet.com^
 ||monitor-ultra.com^
 ||monitor-web-af.dotfashion.cn^
@@ -1053526,6 +1053628,7 @@ zzzzzzz0379098305467195353458278.com
 ||monitor.repassa.com.br^
 ||monitor.reverion.dev^
 ||monitor.safire.ac.za^
+||monitor.scf.pt.xiaomi.com^
 ||monitor.server26.net^
 ||monitor.slb.xiaoheihe.cn^
 ||monitor.sme.sk^
@@ -1074716,6 +1074819,7 @@ zzzzzzz0379098305467195353458278.com
 ||nav-whatsapp.hk.cn^
 ||nav-xinjingpu.com.cn^
 ||nav.cn.ronghub.com^
+||nav.sec.miui.com^
 ||nav1.jp^
 ||nava.app.om-circle.it^
 ||nava777.net^
@@ -1088370,6 +1088474,7 @@ zzzzzzz0379098305467195353458278.com
 ||nmemmxppobohkibsp.org^
 ||nmengineering.co.za^
 ||nmetrics.samsung.com^
+||nmetrics.samsungmobile.com^
 ||nmeu.shop^
 ||nmfaaspqsfyg.com^
 ||nmfglawsleujk.space^
@@ -1089244,7 +1089349,6 @@ zzzzzzz0379098305467195353458278.com
 ||nobilismkt.com^
 ||nobilitymanis.xyz^
 ||nobiloption-ai.digital^
-||nobiloption-ai.online^
 ||nobiloptionai-bot.uk^
 ||nobiloptionai-fr.net^
 ||nobilrendante.pro^
@@ -1099542,6 +1099646,7 @@ zzzzzzz0379098305467195353458278.com
 ||o.valdeaisne.co^
 ||o.vg^
 ||o.webmd.com^
+||o.xbox.com^
 ||o.xoxknct.com^
 ||o0-0.com^
 ||o000oo.com^
@@ -1109194,7 +1109299,6 @@ zzzzzzz0379098305467195353458278.com
 ||oldeuqek.bond^
 ||oldfacebook.com^
 ||oldfaithfulshoponline.shop^
-||oldfashioned-friend.pro^
 ||oldfashionedffm.de^
 ||oldfashionedoffer.com^
 ||oldfast.com^
@@ -1115952,7 +1116056,6 @@ zzzzzzz0379098305467195353458278.com
 ||oozehq.shop^
 ||oozgopfevk.info^
 ||oozicbcnlfe.biz^
-||ooziestpegwood.cyou^
 ||oozone.online^
 ||oozpazqgt.shop^
 ||oozushirp.com^
@@ -1121615,6 +1121718,7 @@ zzzzzzz0379098305467195353458278.com
 ||orsxcte.qpon^
 ||orsxoexdpijtvlagm.org^
 ||ort-stsdk.vivo.com.cn^
+||ort-stsdk.vivoglobal.com^
 ||ort.wellsfargo.com^
 ||orta.xyz^
 ||ortahaberler.sbs^
@@ -1143592,7 +1143696,6 @@ zzzzzzz0379098305467195353458278.com
 ||perunexora.digital^
 ||perungordonerasing.qpon^
 ||perunkapitisk.net^
-||perunninon.click^
 ||perupuntocom.com^
 ||perusearidjagged.com^
 ||perusedebutsouvenir.com^
@@ -1161247,6 +1161350,7 @@ zzzzzzz0379098305467195353458278.com
 ||pmingdoes.com^
 ||pmiqpskfkwkc.net^
 ||pmir.3g.qq.com^
+||pmir.sec.miui.com^
 ||pmisueysqppbtabyk.org^
 ||pmiwdc.org^
 ||pmixrljsb.biz^
@@ -1161545,7 +1161649,6 @@ zzzzzzz0379098305467195353458278.com
 ||pnaf-pt.online^
 ||pnaf-pt.site^
 ||pnaf.click^
-||pnaf.site^
 ||pnajcjelrjxnm.website^
 ||pnalc.biz^
 ||pnasqa.help^
@@ -1161924,6 +1162027,7 @@ zzzzzzz0379098305467195353458278.com
 ||pnronbjpvl.com^
 ||pnrrlsutjqehrqyko.net^
 ||pnrt-stsdk.vivo.com.cn^
+||pnrt-stsdk.vivoglobal.com^
 ||pnrtscr.com^
 ||pnruuynjypaclfnhj.org^
 ||pnrvhxud.biz^
@@ -1179925,6 +1180029,7 @@ zzzzzzz0379098305467195353458278.com
 ||prt-mdg-whatsapp.com.cn^
 ||prt-or-067.com^
 ||prt-stsdk.vivo.com.cn^
+||prt-stsdk.vivoglobal.com^
 ||prtaeabtyhihsefge.org^
 ||prtawe.com^
 ||prtc.net^
@@ -1189592,7 +1189697,6 @@ zzzzzzz0379098305467195353458278.com
 ||qcjgyhgwtzlzv.space^
 ||qcjrsofhgriuojsfo.com^
 ||qcjslm.com^
-||qcjuunzypko6ugw67xt7wmk.rest^
 ||qcjxdpmwbbctrdhst.org^
 ||qcjxlauwhdgdf.space^
 ||qcjyzf.info^
@@ -1201467,6 +1201571,7 @@ zzzzzzz0379098305467195353458278.com
 ||r.sascdn.com^
 ||r.scraperib.com^
 ||r.sdiapi.net^
+||r.sg.sec.miui.com^
 ||r.sh^
 ||r.shaarp.ai^
 ||r.shoplazza.com^
@@ -1216507,6 +1216612,7 @@ zzzzzzz0379098305467195353458278.com
 ||report.migufun.com^
 ||report.ml.youngjoygame.com^
 ||report.mtech.supercell.com^
+||report.n.xiaomi.com^
 ||report.nfa.qq.com^
 ||report.pixverse.ai^
 ||report.pro-konfig.de^
@@ -1243611,6 +1243717,7 @@ zzzzzzz0379098305467195353458278.com
 ||samsungair.com^
 ||samsungaireviews.com^
 ||samsungalliancerewards.com^
+||samsungallstore.com^
 ||samsunganyway.com^
 ||samsungapp.com^
 ||samsungappliance-repair.com^
@@ -1252570,6 +1252677,7 @@ zzzzzzz0379098305467195353458278.com
 ||sebydeumuhzx.com^
 ||sec-binance.co^
 ||sec-binance.com.cn^
+||sec-cdn.static.intl.xiaomi.net^
 ||sec-cdn.static.xiaomi.net^
 ||sec-citi.bridgetrack.com^
 ||sec-coinbase.com^
@@ -1257592,6 +1257700,7 @@ zzzzzzz0379098305467195353458278.com
 ||sentry.baseomni.ru^
 ||sentry.bcel.dev^
 ||sentry.bconnect.barmer.de^
+||sentry.be.xiaomi.com^
 ||sentry.be.zeptodev.com^
 ||sentry.beap.pro^
 ||sentry.becklyn.network^
@@ -1258824,6 +1258933,7 @@ zzzzzzz0379098305467195353458278.com
 ||sentry.seadev-studios.com^
 ||sentry.seayoo.io^
 ||sentry.sec-dojo.com^
+||sentry.sec.miui.com^
 ||sentry.securewebsystems.net^
 ||sentry.seedr.cc^
 ||sentry.selfservicerepair.eu^
@@ -1262668,7 +1262778,6 @@ zzzzzzz0379098305467195353458278.com
 ||servipsq.top^
 ||servipsr.top^
 ||servipueblasamsung.com^
-||servir-au-2rima.fr^
 ||servis-hizmet-tr.online^
 ||servis-hizmeti.online^
 ||servis-hizmetim.online^
@@ -1264906,7 +1265015,6 @@ zzzzzzz0379098305467195353458278.com
 ||sg-track.redfinger.com^
 ||sg-tracking.roai.shop^
 ||sg-trustwallet.com^
-||sg-verifications.fr^
 ||sg-video.xyz^
 ||sg-vpw-whatsapp.com.cn^
 ||sg-whats-app.com.cn^
@@ -1271003,7 +1271111,6 @@ zzzzzzz0379098305467195353458278.com
 ||sheogueramate.qpon^
 ||sheoguetom.com^
 ||sheolicbytes.digital^
-||sheolswrntburrock.cyou^
 ||sheorgilnoiavkbsg.org^
 ||sheout.vip^
 ||sheparc.com^
@@ -1288033,6 +1288140,7 @@ zzzzzzz0379098305467195353458278.com
 ||smetrics.ryka.com^
 ||smetrics.salliemae.com^
 ||smetrics.samedelman.com^
+||smetrics.samsung.com.cn^
 ||smetrics.samsung.com.intern.schreinereistumpf.de^
 ||smetrics.samsung.com^
 ||smetrics.santander.co.uk^
@@ -1290473,7 +1290581,6 @@ zzzzzzz0379098305467195353458278.com
 ||soapboxrecant.cfd^
 ||soapedneuric.qpon^
 ||soaper.tv^
-||soapersovendry.com^
 ||soaperynutate.cfd^
 ||soapfighters.com^
 ||soapibot.digital^
@@ -1312184,7 +1312291,6 @@ zzzzzzz0379098305467195353458278.com
 ||spaceexr.com^
 ||spaceexus.com^
 ||spacefls.com^
-||spacefortuna-casino.fr^
 ||spacefortuna-en-ligne.fr^
 ||spacefortuna-enligne.fr^
 ||spacefortuna-fr.fr^
@@ -1324137,6 +1324243,7 @@ zzzzzzz0379098305467195353458278.com
 ||stagheaddesignsonline.shop^
 ||stagiimedicale.econyouth.ro^
 ||staging-analytics.yanovis.com^
+||staging-analyze.pt.xiaomi.com^
 ||staging-api-euw2.frost-bank.us^
 ||staging-api.kreator.rocks^
 ||staging-api.kreators.gallery^
@@ -1324168,7 +1324275,9 @@ zzzzzzz0379098305467195353458278.com
 ||staging.amediatech.net^
 ||staging.amiadashboard.uk^
 ||staging.amicididublino.com^
+||staging.api.zhuti.n.xiaomi.com^
 ||staging.app.konvoj.io^
+||staging.appapi.n.xiaomi.com^
 ||staging.arcade.software^
 ||staging.armipour.com^
 ||staging.auth.netsense.app^
@@ -1324239,6 +1324348,7 @@ zzzzzzz0379098305467195353458278.com
 ||staging.slotify.to^
 ||staging.solterraonline.com^
 ||staging.spaarvarkens.be^
+||staging.stat.pt.xiaomi.com^
 ||staging.stemonline.tech^
 ||staging.stephensylvia.com^
 ||staging.studywithfriends.org^
@@ -1324926,7 +1325036,6 @@ zzzzzzz0379098305467195353458278.com
 ||standardpension.com^
 ||standardpiteous.com^
 ||standardprecisionbellows.com^
-||standardpress.shop^
 ||standardprocesslife.shop^
 ||standardresearchjournals.org^
 ||standardreserve.app^
@@ -1335678,6 +1335787,7 @@ zzzzzzz0379098305467195353458278.com
 ||streamavonexpro.net^
 ||streamaxuhd.com^
 ||streamback.ff.avast.com^
+||streamback.ff.avast.sec.miui.com^
 ||streambeam.io^
 ||streambeesearch.com^
 ||streambest.mom^
@@ -1353054,7 +1353164,6 @@ zzzzzzz0379098305467195353458278.com
 ||takapra.com^
 ||takar-akuji-offi-cial.cnpes.club^
 ||takaraalgo.pro^
-||takaraalgosoft.pro^
 ||takaraflowdex-sbs.pages.dev^
 ||takaramachi.furendo.co.jp^
 ||takari-amazonie.com^
@@ -1365376,7 +1365485,6 @@ zzzzzzz0379098305467195353458278.com
 ||tenki.dk^
 ||tenkif.com^
 ||tenkolook.shop^
-||tenlahippie.rest^
 ||tenlets.com^
 ||tenlineunden.uno^
 ||tenlittle.shop^
@@ -1367691,6 +1367799,7 @@ zzzzzzz0379098305467195353458278.com
 ||test.98web.eu.org^
 ||test.aaa.wallrtconnect.com^
 ||test.admin.topliefer.com^
+||test.admin.xmpush.xiaomi.com^
 ||test.aicoding.maxminnn.cn^
 ||test.aitacbro.com^
 ||test.alojamentouniversitario.com^
@@ -1377585,7 +1377694,6 @@ zzzzzzz0379098305467195353458278.com
 ||theshortener.com^
 ||theshuffled.shop^
 ||theshwomen.shop^
-||thesialmudland.com^
 ||thesicshopoutlet.com^
 ||thesidas.shop^
 ||thesierraco.shop^
@@ -1384210,7 +1384318,16 @@ zzzzzzz0379098305467195353458278.com
 ||tj.youzanyun.com^
 ||tj.yunduan.cn^
 ||tj001m.0571zkfk.com^
+||tj1-new.scf.pt.xiaomi.com^
+||tj1.master.pt.xiaomi.com^
+||tj1.payment.pt.xiaomi.com^
+||tj1.scf.pt.xiaomi.com^
+||tj1.staging.ins.pt.xiaomi.com^
+||tj1.staging.mifi.pt.xiaomi.com^
+||tj1.staging.nfcpay.xiaomi.com^
+||tj1.staging.pay.xiaomi.com^
 ||tj1.stagingouter.pay.xiaomi.com^
+||tj1.test.pay.xiaomi.com^
 ||tj1.youzan.com^
 ||tj1.youzanyun.com^
 ||tj123.org^
@@ -1393695,11 +1393812,13 @@ zzzzzzz0379098305467195353458278.com
 ||tr-ss.yourfirm.at^
 ||tr-ss.yourfirm.de^
 ||tr-st-sl.vivoglobal.com^
+||tr-st-sysupgrade.vivoglobal.com^
 ||tr-stast.live^
 ||tr-steiner-vision-de.affex.org^
 ||tr-steiner-vision-it.affex.org^
 ||tr-stsdk.vivoglobal.com^
 ||tr-suwen.shop^
+||tr-sysupgrade-api.vivoglobal.com^
 ||tr-timesync.vivoglobal.com^
 ||tr-tr.com^
 ||tr-usly.shop^
@@ -1393709,6 +1393828,7 @@ zzzzzzz0379098305467195353458278.com
 ||tr-vcode-od.vivoglobal.com^
 ||tr-vcode-or.vivoglobal.com^
 ||tr-vsgamers-es.affex.org^
+||tr-weather.vivoglobal.com^
 ||tr-web-alisveris-get-islemler.online^
 ||tr-web-alisveris.online^
 ||tr-web-islemler-get-alisveris.online^
@@ -1406866,7 +1406986,6 @@ zzzzzzz0379098305467195353458278.com
 ||truly1-iure74.cfd^
 ||truly1-laborum93.cfd^
 ||truly1-nam90.cfd^
-||truly1-perspiciatis75.cfd^
 ||truly1-porro16.cfd^
 ||truly1-qui11.cfd^
 ||truly1-qui43.cfd^
@@ -1407073,7 +1407192,6 @@ zzzzzzz0379098305467195353458278.com
 ||truly6-molestias19.cfd^
 ||truly6-nemo13.cfd^
 ||truly6-neque28.cfd^
-||truly6-neque36.cfd^
 ||truly6-nesciunt80.cfd^
 ||truly6-non81.cfd^
 ||truly6-nostrum91.cfd^
@@ -1423823,7 +1423941,6 @@ zzzzzzz0379098305467195353458278.com
 ||unbrandedcasino.fr^
 ||unbrazegestae.shop^
 ||unbrick.id^
-||unbriefcoeval.cyou^
 ||unbripereq.store^
 ||unbrokenexora.click^
 ||unbrokewaiver.com^
@@ -1447120,6 +1447237,7 @@ zzzzzzz0379098305467195353458278.com
 ||vhrxlsovsccxkdaqs.org^
 ||vhryjkhredyetstadt.net^
 ||vhs.link^
+||vhs.wwstat.com.ctdns.cn^
 ||vhs.wwstat.com.eo.dnse0.com^
 ||vhs.wwstat.com.eo.unicomcdn.com.cn^
 ||vhs.wwstat.com^
@@ -1462195,7 +1462313,6 @@ zzzzzzz0379098305467195353458278.com
 ||vynoron.shop^
 ||vynosify-cz.net^
 ||vynosify.com^
-||vynosifytech.pro^
 ||vynotedapt.site^
 ||vynotracoh.site^
 ||vynoucdrive.site^
@@ -1465395,7 +1465512,6 @@ zzzzzzz0379098305467195353458278.com
 ||wapi.ndtv.com^
 ||wapigface.com^
 ||wapisha.business^
-||wapitiemigreebiontic.cyou^
 ||wapitismee.rest^
 ||wapiy.ai^
 ||wapk8com.com^
@@ -1538647,6 +1538763,7 @@ zzzzzzz0379098305467195353458278.com
 ||zmesmje.org^
 ||zmeso.com^
 ||zmetgzbibxtpa.site^
+||zmetrics.msn.com^
 ||zmewqybrjlblp.com^
 ||zmeyqcsabtp.net^
 ||zmfadkssvt.info^

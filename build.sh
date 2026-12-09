@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds blocklist.txt: every list in sources.txt + custom.txt, minus allow.txt.
+# Builds blocklist.txt: every list in sources.txt + custom.txt + frozen.txt, minus allow.txt.
 # Refuses to publish if a download fails or the list shrinks by more than half
 # (FORCE=1 overrides, e.g. after removing a source on purpose).
 set -euo pipefail
@@ -17,7 +17,7 @@ done > "$tmp/raw"
 # Keeps two line formats Pi-hole understands: "x" blocks exactly x,
 # "||x^" blocks x and all its subdomains. Hosts lines (0.0.0.0 x) become "x".
 d='([a-z0-9_][a-z0-9_-]*\.)+[a-z0-9-]+'
-cat "$tmp/raw" custom.txt | tr -d '\r' | tr '[:upper:]' '[:lower:]' \
+cat "$tmp/raw" custom.txt frozen.txt | tr -d '\r' | tr '[:upper:]' '[:lower:]' \
   | sed -E 's/#.*//; s/^(0\.0\.0\.0|127\.0\.0\.1|::1?)[[:space:]]+//; s/\^.*$/^/; s/[[:space:]]+$//' \
   | grep -E "^($d|\|\|$d\^)$" \
   | grep -vE '^[0-9.]+$|^(localhost|local|broadcasthost)(\.localdomain)?$' \
