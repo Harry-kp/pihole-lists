@@ -3,7 +3,7 @@ on:
   schedule: [{ cron: "30 1 * * *" }]
   workflow_dispatch:
   push:
-    paths: [sources.txt, custom.txt, frozen.txt, allow.txt, build.sh]
+    paths: [sources.txt, custom.txt, build.sh]
 concurrency: blocklist
 permissions:
   contents: write
@@ -16,5 +16,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add blocklist.txt
+          m=$(awk -v n="$(wc -l < blocklist.txt)" 'BEGIN { printf "%.2fM", n / 1e6 }')
+          sed -i -E "s|badge/domains-[0-9.]+M-|badge/domains-$m-|" README.md
+          git add blocklist.txt README.md
           git diff --cached --quiet || { git commit -m "Update blocklist" && git push; }
