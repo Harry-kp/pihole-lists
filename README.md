@@ -1,7 +1,7 @@
 # Pi-hole Blocklist: 44 trusted lists, one URL, updated daily
 
 [![Update](https://github.com/Harry-kp/pihole-lists/actions/workflows/update.yml/badge.svg)](https://github.com/Harry-kp/pihole-lists/actions/workflows/update.yml)
-![Domains](https://img.shields.io/badge/domains-1.70M-2ea44f)
+![Domains](https://img.shields.io/badge/domains-1.69M-2ea44f)
 ![Last update](https://img.shields.io/github/last-commit/Harry-kp/pihole-lists?label=updated)
 ![Stars](https://img.shields.io/github/stars/Harry-kp/pihole-lists?style=social)
 
